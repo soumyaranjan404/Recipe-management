@@ -238,15 +238,15 @@ src
 
 ## 🏠 Home Page
 
-<img src="https://github.com/Somanath-Singh/Recipe-Management-System/blob/main/project-img/home1.png">
+<img src="https://github.com/soumyaranjan404/Recipe-management/blob/main/project-img/home1.png">
 
-<img src="https://github.com/Somanath-Singh/Recipe-Management-System/blob/main/project-img/home2.png">
+<img src="https://github.com/soumyaranjan404/Recipe-management/blob/main/project-img/home2.png">
 
 ---
 
 ## 🔐 Login Page
 
-<img src="https://github.com/Somanath-Singh/Recipe-Management-System/blob/main/project-img/login.png">
+<img src="https://github.com/soumyaranjan404/Recipe-management/blob/main/project-img/login.png">
 
 ---
 
@@ -258,31 +258,31 @@ src
 
 ## 📝 User Registration
 
-<img src="https://github.com/Somanath-Singh/Recipe-Management-System/blob/main/project-img/register.png">
+<img src="https://github.com/soumyaranjan404/Recipe-management/blob/main/project-img/register.png">
 
 ---
 
 ## ➕ Add Recipe
 
-<img src="https://github.com/Somanath-Singh/Recipe-Management-System/blob/main/project-img/add_recipe.png">
+<img src="https://github.com/soumyaranjan404/Recipe-management/blob/main/project-img/add_recipe.png">
 
 ---
 
 ## 📚 All Recipes
 
-<img src="https://github.com/Somanath-Singh/Recipe-Management-System/blob/main/project-img/recipes.png">
+<img src="https://github.com/soumyaranjan404/Recipe-management/blob/main/project-img/recipes.png">
 
 ---
 
 ## 🍛 Recipe Details
 
-<img src="https://github.com/Somanath-Singh/Recipe-Management-System/blob/main/project-img/one-recipe.png">
+<img src="https://github.com/soumyaranjan404/Recipe-management/blob/main/project-img/one-recipe.png">
 
 ---
 
 ## 💬 Comments & Ratings
 
-<img src="https://github.com/Somanath-Singh/Recipe-Management-System/blob/main/project-img/comments.png">
+<img src="https://github.com/soumyaranjan404/Recipe-management/blob/main/project-img/comments.png">
 
 ---
 
